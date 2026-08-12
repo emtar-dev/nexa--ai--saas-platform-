@@ -1,0 +1,6 @@
+{
+  "name": "AI Creative Studio",
+  "description": "An all-in-one AI Studio workspace powered by Gemini API for text generation, image creation, document analysis, and speech synthesis.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
